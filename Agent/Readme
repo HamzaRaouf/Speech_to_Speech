@@ -1,0 +1,10 @@
+commands to Run Project:
+clone project from git , create virtual environment, install all libereies which are in requirements.txt file  
+For Run FasterWhispter -> after activate env , go to the directory of fasterWhisper Run this command in Terminal 
+uvicorn main:app --reload
+
+For Run Melo TTS :got the Voice assistant folder and Run this command :python local_tts_api.py
+
+
+For Run Main file just Run Python file :
+python Vad_stt_llm_tts.py
